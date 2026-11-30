@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Portfolio </title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+ 
+  <header>
+    <a class="logo" href="index.html">Portfolio</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="wrap">
+      <h1>Contact </h1>
+      <form>
+        <fieldset>
+          <legend>Your details</legend>
+          <label for="name">Name</label>
+          <input id="name" type="text" placeholder="Your name" required minlength="2">
+
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="you@example.com" required>
+
+          <label for="phone">Phone</label>
+          <input id="phone" type="tel" placeholder="9800000000" pattern="[0-9]{10}">
+
+          <label for="subject">Subject</label>
+          <select id="subject">
+            <option>Hire me</option>
+            <option>Question</option>
+            <option>subject name</option>
+          </select>
+        </fieldset>
+
+        <fieldset>
+          <legend>Message</legend>
+          <p>Preferred contact:
+            <input type="radio" name="contact" id="r1" checked><label for="r1">Email</label>
+            <input type="radio" name="contact" id="r2"><label for="r2">Phone</label>
+          </p>
+          <p><input type="checkbox" id="sub"><label for="sub">Subscribe to updates</label></p>
+          <label for="msg">Message</label>
+          <textarea id="msg" rows="5" required></textarea>
+        </fieldset>
+
+        <button class="btn" type="submit">Send</button>
+      </form>
+
+      <h2>My city</h2>
+      <iframe title="Map of Kathmandu" src="https://www.google.com/maps?q=Kathmandu&output=embed"></iframe>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="https://github.com" target="_blank">GitHub</a> |
+       <a href="https://linkedin.com" target="_blank">LinkedIn</a> 
+       
+    <p>&copy; sanjok shrestha</p>
+  </footer>
+</body>
+</html>
